@@ -88,6 +88,10 @@ body{
   flex:1;
   text-align:center;
   color:#fff;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:12px; /* espace entre le nom, le rôle et les contacts */
 }
 .id h1{
   margin:0;
@@ -109,30 +113,35 @@ body{
 .contacts{
   list-style:none;
   padding:0;
-  margin:0;
-  display:flex;
-  flex-wrap:wrap;
-  justify-content:center;
-  gap:24px;
+  margin:0 auto;
+  display:grid;
+  grid-template-columns: repeat(2, auto); /* 2 colonnes */
+  column-gap:40px; /* espace horizontal entre les 2 colonnes */
+  row-gap:8px;     /* espace vertical entre les lignes */
   font-size:16px;
   font-family:"Lato", sans-serif;
   color:#fff;
+  text-align:left; /* aligne chaque item à gauche */
+  max-width:400px; /* évite que ça parte trop large */
 }
+
 .contacts li{
   color:#fff;
+  white-space:nowrap;
 }
+
 .contacts a{
+  color:#fff;
+  text-decoration:none;
   background:none;
   padding:0;
   border-radius:0;
-  color:#fff;
-  text-decoration:none;
 }
+
 .contacts a:hover{
   text-decoration:underline;
   background:none;
 }
-
 /* ====================== */
 /*      LAYOUT GLOBAL     */
 /* ====================== */
